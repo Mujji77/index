@@ -239,5 +239,26 @@ nav a:hover{
     }
 }
 
+.games h2{
+    font-size:45px;
+    color:#00ff99;
+    text-align:center;
+    text-transform:uppercase;
+    letter-spacing:2px;
+    margin-bottom:35px;
+    text-shadow:0 0 8px #00ff99;
+    animation:softGlow 2s infinite alternate;
+}
+
+@keyframes softGlow{
+    from{
+        text-shadow:0 0 5px #00ff99;
+    }
+    to{
+        text-shadow:0 0 12px #00ff99;
+    }
+}
+
+
 
 
